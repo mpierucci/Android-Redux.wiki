@@ -1,4 +1,4 @@
 # Welcome to the Android-Redux wiki!
 
 
-## [Testing](https://github.com/mpierucci/Android-Redux/wiki/Testing---WIP)
+## [Testing](https://github.com/mpierucci/Android-Redux/wiki/Testing-WIP)
