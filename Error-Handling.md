@@ -1,3 +1,6 @@
 This project takes a functional error handling approach. The presentation and domain layer work with defined errors, and there is no exception handling. If an exception should be raised at any point then this is an unexpected scenario for the application, needs to be logged and handled accordingly.
 
 Exception handling does take play in the data layer, as is the boundary between our application and external sources ( endpoint, sensors, etc). When dealing with external modules potential exception needs to be handled and translated into data errors which are later mapped into domain/presentation errors accordingly. As stated before unhandled exception that arent caught within the data layer is real unexpected scenarios so when integrating an external module consideration of potential exceptions is crucial.
+
+
+In terms of error definition for the domain layer and onwards, there is no strict policy applied. Errors can be defined in the most convenient way of the exposed API. ( Custom error per repository/data source or shared within a module). Given the scope and complexity of the app there is no need for a massive elaborate error schema and it presents the idea to be expanded as any other implementation needs.
